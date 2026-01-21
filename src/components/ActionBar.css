@@ -1,0 +1,86 @@
+.action-bar {
+  background-color: #fafafa;
+  border-right: 1px solid #e5e5e5;
+  border-radius: 8px 0 0 8px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.action-bar-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+}
+
+/* Reduce gap between individual action buttons (not groups) */
+.action-bar-content > button {
+  margin-top: 0;
+}
+
+/* Tighter spacing for secondary action group (pagination arrows) */
+.action-group-secondary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.action-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.action-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid #e5e5e5;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #525252;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.action-button:hover {
+  background-color: #f5f5f5;
+  border-color: #d4d4d4;
+  color: #0a0a0a;
+}
+
+.action-button:active {
+  background-color: #e5e5e5;
+}
+
+.action-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  color: #a3a3a3;
+  line-height: 18px;
+}
+
+/* Fixed 10px spacer (just empty space, not a line) */
+.action-spacer-fixed {
+  width: 26px;
+  height: 10px;
+  background-color: #fafafa;
+  flex-shrink: 0;
+}
+
+/* Flex spacer that grows to push help button to bottom */
+.action-spacer-flex {
+  flex: 1;
+  min-height: 1px;
+  width: 16px;
+  background-color: #fafafa;
+}
