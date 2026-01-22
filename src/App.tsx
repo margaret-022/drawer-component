@@ -141,14 +141,6 @@ function App() {
               <span className="size-spec">100% width (16px padding)</span>
             </button>
           </div>
-
-          <div className="current-state">
-            <p>
-              <strong>Current size:</strong> {drawerSize.toUpperCase()}
-              {isDrawerOpen && ' (Open)'}
-            </p>
-            {isDrawerOpen && <p><strong>Current page:</strong> {currentPage}</p>}
-          </div>
         </div>
 
         <div className="demo-content">
